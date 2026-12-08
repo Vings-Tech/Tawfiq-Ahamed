@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tawfiq Ahamed | Business Research &amp; Development</title>
+    <meta
+      name="description"
+      content="Explore the professional portfolio of Tawfiq Ahamed, a Public Policy graduate based in Dubai, UAE, with experience in research, market analysis, policy research and structured business communication."
+    />
+    <meta property="og:title" content="Tawfiq Ahamed | Business Research & Development" />
+    <meta
+      property="og:description"
+      content="Explore the professional portfolio of Tawfiq Ahamed, a Public Policy graduate based in Dubai, UAE, with experience in research, market analysis, policy research and structured business communication."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Tawfiq Ahamed" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tawfiq Ahamed | Business Research & Development" />
+    <meta
+      name="twitter:description"
+      content="Explore the professional portfolio of Tawfiq Ahamed, a Public Policy graduate based in Dubai, UAE, with experience in research, market analysis, policy research and structured business communication."
+    />
+    <meta name="theme-color" content="#101225" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ta-portfolio-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          var root = document.documentElement;
+          if (theme === 'dark') {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            meta.setAttribute('content', theme === 'dark' ? '#101225' : '#F8F9FF');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Tawfiq Ahamed",
+        "jobTitle": "Business Research & Development",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dubai",
+          "addressCountry": "United Arab Emirates"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "BS Abdur Rahman Crescent Institute of Science and Technology"
+        },
+        "knowsAbout": [
+          "Market Research",
+          "Public Policy",
+          "Data Analysis",
+          "Report Writing",
+          "Structured Business Communication"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

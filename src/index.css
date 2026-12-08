@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-main: #F8F9FF;
+    --bg-secondary: #FFFFFF;
+    --bg-card: #FFFFFF;
+    --accent-primary: #6555F5;
+    --accent-secondary: #8275FF;
+    --text-main: #191B32;
+    --text-secondary: #6D7189;
+    --border-subtle: rgba(20, 25, 60, 0.12);
+    --nav-glass: rgba(255, 255, 255, 0.82);
+    --nav-panel-glass: rgba(255, 255, 255, 0.94);
+    --card-shadow: 0 12px 32px -12px rgba(25, 27, 50, 0.08);
+    --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  .dark {
+    --bg-main: #101225;
+    --bg-secondary: #171A32;
+    --bg-card: #1C203A;
+    --accent-primary: #6555F5;
+    --accent-secondary: #8275FF;
+    --text-main: #F5F5FF;
+    --text-secondary: #A7ABC2;
+    --border-subtle: rgba(255, 255, 255, 0.10);
+    --nav-glass: rgba(23, 26, 50, 0.78);
+    --nav-panel-glass: rgba(23, 26, 50, 0.94);
+    --card-shadow: 0 18px 40px -16px rgba(5, 6, 18, 0.55);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    transition: background-color 250ms ease, color 250ms ease;
+    overflow-x: clip;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  ::selection {
+    background-color: rgba(101, 85, 245, 0.28);
+    color: inherit;
+  }
+}
+
+/* Reusable semantic surface helpers */
+.surface-main {
+  background-color: var(--bg-main);
+}
+
+.surface-secondary {
+  background-color: var(--bg-secondary);
+}
+
+.surface-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--card-shadow);
+}
+
+.nav-glass {
+  background-color: var(--nav-glass);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.nav-panel-glass {
+  background-color: var(--nav-panel-glass);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+}
+
+.text-main {
+  color: var(--text-main);
+}
+
+.text-muted {
+  color: var(--text-secondary);
+}
+
+.border-subtle {
+  border-color: var(--border-subtle);
+}
+
+.gradient-brand {
+  background: linear-gradient(135deg, #6555F5 0%, #8275FF 100%);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #6555F5 0%, #8275FF 60%, #A99FFF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
